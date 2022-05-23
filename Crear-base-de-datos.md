@@ -1,5 +1,6 @@
 ````
-Para esta demo se ocupo la base de datos postgresql al momento que el contenedor de postgres se crea una database automaticamente.
+Para esta demo se ocupo la base de datos postgresql,
+al momento que el contenedor de docker se ejecuta postgres crea una database automaticamente.
 A continuacion se ejecutaran los siguientes script para crear las tablas de la base de datos.
 
 create table alcaldia
